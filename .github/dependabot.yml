@@ -17,6 +17,9 @@ updates:
       # @types/node must match the minimum supported Node.js version
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # typescript-eslint limits the supported TypeScript versions
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: "/"
