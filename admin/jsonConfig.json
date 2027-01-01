@@ -1,0 +1,64 @@
+{
+    "i18n": true,
+    "type": "panel",
+    "items": {
+        "accountDomain": {
+            "type": "text",
+            "label": "Account address",
+            "help": "The address you open the app with, for example company.ezdis.net",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "apiToken": {
+            "type": "password",
+            "label": "API token",
+            "help": "Created in the app under EV Chargers > General settings > Home Assistant",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "pollInterval": {
+            "type": "number",
+            "label": "Polling interval",
+            "help": "Seconds, from 15 to 1800",
+            "newLine": true,
+            "min": 15,
+            "max": 1800,
+            "step": 1,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "adaptivePolling": {
+            "type": "checkbox",
+            "label": "Ask less often when nothing is charging",
+            "help": "The longer of your interval and the one the server suggests is used",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "apiBaseUrl": {
+            "type": "text",
+            "label": "API URL (advanced)",
+            "help": "Leave empty unless you were given another address",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        }
+    }
+}

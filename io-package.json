@@ -1,0 +1,127 @@
+{
+    "common": {
+        "name": "ezdis",
+        "version": "0.0.1",
+        "news": {
+            "0.0.1": {
+                "en": "initial release",
+                "de": "Erstveröffentlichung",
+                "ru": "Начальная версия",
+                "pt": "lançamento inicial",
+                "nl": "Eerste uitgave",
+                "fr": "Première version",
+                "it": "Versione iniziale",
+                "es": "Versión inicial",
+                "pl": "Pierwsze wydanie",
+                "uk": "Початкова версія",
+                "zh-cn": "首次发布"
+            }
+        },
+        "titleLang": {
+            "en": "EzDIS EV chargers",
+            "de": "EzDIS Ladestationen",
+            "ru": "Зарядные станции EzDIS",
+            "pt": "Carregadores EzDIS",
+            "nl": "EzDIS-laadpalen",
+            "fr": "Bornes de recharge EzDIS",
+            "it": "Stazioni di ricarica EzDIS",
+            "es": "Cargadores EzDIS",
+            "pl": "Stacje ładowania EzDIS",
+            "uk": "Зарядні станції EzDIS",
+            "zh-cn": "EzDIS 充电桩"
+        },
+        "desc": {
+            "en": "Live data of the EV chargers of an EzDIS or EzGYM account",
+            "de": "Live-Daten der Ladestationen eines EzDIS- oder EzGYM-Kontos",
+            "ru": "Текущие данные зарядных станций аккаунта EzDIS или EzGYM",
+            "pt": "Dados ao vivo dos carregadores de uma conta EzDIS ou EzGYM",
+            "nl": "Live gegevens van de laadpalen van een EzDIS- of EzGYM-account",
+            "fr": "Données en direct des bornes de recharge d'un compte EzDIS ou EzGYM",
+            "it": "Dati in tempo reale delle stazioni di ricarica di un account EzDIS o EzGYM",
+            "es": "Datos en vivo de los cargadores de una cuenta EzDIS o EzGYM",
+            "pl": "Bieżące dane stacji ładowania konta EzDIS lub EzGYM",
+            "uk": "Поточні дані зарядних станцій облікового запису EzDIS або EzGYM",
+            "zh-cn": "EzDIS 或 EzGYM 账户充电桩的实时数据"
+        },
+        "authors": [
+            "EzDIS <soporte@ezdis.net>"
+        ],
+        "keywords": [
+            "EV charger",
+            "wallbox",
+            "OCPP",
+            "EzDIS",
+            "energy"
+        ],
+        "licenseInformation": {
+            "type": "free",
+            "license": "MIT"
+        },
+        "platform": "Javascript/Node.js",
+        "icon": "ezdis.png",
+        "enabled": true,
+        "extIcon": "https://raw.githubusercontent.com/EzDIS-App/ioBroker.ezdis/main/admin/ezdis.png",
+        "readme": "https://github.com/EzDIS-App/ioBroker.ezdis/blob/main/README.md",
+        "loglevel": "info",
+        "tier": 2,
+        "mode": "daemon",
+        "type": "energy",
+        "compact": true,
+        "connectionType": "cloud",
+        "dataSource": "poll",
+        "adminUI": {
+            "config": "json"
+        },
+        "dependencies": [
+            {
+                "js-controller": ">=6.0.11"
+            }
+        ],
+        "globalDependencies": [
+            {
+                "admin": ">=7.6.20"
+            }
+        ],
+        "docs": {
+            "en": "README.md",
+            "de": "docs/de/README.md"
+        }
+    },
+    "native": {
+        "accountDomain": "",
+        "apiToken": "",
+        "pollInterval": 15,
+        "adaptivePolling": true,
+        "apiBaseUrl": ""
+    },
+    "objects": [],
+    "instanceObjects": [
+        {
+            "_id": "info",
+            "type": "channel",
+            "common": {
+                "name": "Information"
+            },
+            "native": {}
+        },
+        {
+            "_id": "info.connection",
+            "type": "state",
+            "common": {
+                "role": "indicator.connected",
+                "name": "Connected to EzDIS",
+                "type": "boolean",
+                "read": true,
+                "write": false,
+                "def": false
+            },
+            "native": {}
+        }
+    ],
+    "encryptedNative": [
+        "apiToken"
+    ],
+    "protectedNative": [
+        "apiToken"
+    ]
+}

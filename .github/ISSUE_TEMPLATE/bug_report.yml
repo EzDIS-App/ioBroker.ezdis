@@ -1,0 +1,40 @@
+name: Bug report
+description: Something does not work as described in the README
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: adapter-version
+    attributes:
+      label: Adapter version
+    validations:
+      required: true
+  - type: input
+    id: js-controller-version
+    attributes:
+      label: js-controller version
+    validations:
+      required: true
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js version and operating system
+    validations:
+      required: true
+  - type: input
+    id: charger
+    attributes:
+      label: Charger make and model, if the problem is about one charger
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: |
+        Set the log level of the instance to debug, reproduce the problem and paste the relevant lines.
+        Remove your account address and the names of customers first.
+      render: text
