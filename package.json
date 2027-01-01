@@ -1,6 +1,6 @@
 {
   "name": "iobroker.ezdis",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Live data of the EV chargers of an EzDIS or EzGYM account",
   "author": {
     "name": "EzDIS",

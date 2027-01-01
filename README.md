@@ -92,7 +92,11 @@ The token is stored encrypted and is never written to the log.
     ### **WORK IN PROGRESS**
 -->
 
-### **WORK IN PROGRESS**
+### 0.0.2 (2027-01-01)
+
+- (EzDIS) the npm package is published from GitHub Actions with provenance, no changes in the adapter
+
+### 0.0.1 (2027-01-01)
 
 - (EzDIS) initial release
 

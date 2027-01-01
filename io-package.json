@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "ezdis",
-        "version": "0.0.1",
+        "version": "0.0.2",
         "news": {
+            "0.0.2": {
+                "en": "npm package published from GitHub Actions with provenance, no changes in the adapter",
+                "de": "npm-Paket wird über GitHub Actions mit Herkunftsnachweis veröffentlicht, keine Änderungen am Adapter",
+                "ru": "Пакет npm публикуется через GitHub Actions с подтверждением происхождения, адаптер не изменён",
+                "pt": "pacote npm publicado pelo GitHub Actions com comprovação de origem, sem mudanças no adaptador",
+                "nl": "npm-pakket gepubliceerd via GitHub Actions met herkomstbewijs, geen wijzigingen in de adapter",
+                "fr": "paquet npm publié depuis GitHub Actions avec preuve d'origine, aucun changement dans l'adaptateur",
+                "it": "pacchetto npm pubblicato da GitHub Actions con attestazione di provenienza, nessuna modifica all'adattatore",
+                "es": "paquete npm publicado desde GitHub Actions con comprobante de origen, sin cambios en el adaptador",
+                "pl": "pakiet npm publikowany z GitHub Actions z potwierdzeniem pochodzenia, bez zmian w adapterze",
+                "uk": "Пакет npm публікується через GitHub Actions з підтвердженням походження, адаптер не змінено",
+                "zh-cn": "npm 包通过 GitHub Actions 发布并附带来源证明，适配器无变化"
+            },
             "0.0.1": {
                 "en": "initial release",
                 "de": "Erstveröffentlichung",
